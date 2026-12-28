@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="220" viewBox="0 0 840 220" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="840" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D0C14"/>
+      <stop offset="100%" stop-color="#08070D"/>
+    </linearGradient>
+    <radialGradient id="amberGlow" cx="22%" cy="0%" r="65%">
+      <stop offset="0%" stop-color="#FFB020" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#FFB020" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#FFB020" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="crimsonGlow" cx="88%" cy="100%" r="55%">
+      <stop offset="0%" stop-color="#9E2438" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#9E2438" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="840" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#FFB020" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="accentPill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFB020" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.08"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#FFFFFF" stroke-opacity="0.032" stroke-width="1"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="839" height="219" rx="18"/>
+    </clipPath>
+    <clipPath id="logoClip">
+      <rect x="44" y="52" width="76" height="76" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="840" height="220" fill="url(#bg)"/>
+    <rect width="840" height="220" fill="url(#grid)"/>
+    <rect width="840" height="220" fill="url(#amberGlow)"/>
+    <rect width="840" height="220" fill="url(#crimsonGlow)"/>
+
+    <!-- Top amber hairline accent -->
+    <rect x="80" y="0" width="260" height="1.5" fill="#FFB020" fill-opacity="0.45"/>
+
+    <!-- Brand Logo -->
+    <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAMAAAD04JH5AAADAFBMVEUXEhkRDBMuFRhPGhj7100mHCP5xzVxIhmLJxj85mdpHBceGSB0GSz74ln2ty9PISFVIRz6y0P70jvzqCdKHCLwqhz1mSgnICZuJDAvDBGHGzHwlR3yiCiPJS6vVy6vdy/uiBysSSnXpUmONhjwqEbSmTazZjPMZzY2IwuRNyW1hDDyt0eORyzLhk773WLMeTZsDBJ0NihVORLyt29uOBOLWxpMCg/IekXLhzbsex3XpDSZRhimRRpsQhmVZBj0x2t5J0LpeTCRaDDZmFOPViqFFRu0d0vppmjDXC/St1HythzHumepaBvohkj5yozaxWSjUxv94D66kTPSmWn+82aaczByDiK0a0mtPCHxmkuuNxP/91h5VCireR3/1IuiKhPTp2NqTCf//apaSiOzjUbGTCLHcB/awEL85JWWbUDXuT+noHJeDiBYQxukdmG8pUyrm1KiVkHvmnR1URUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABI1qe8AAABAHRSTlP/////////////////////////////////////////////////////////////////////////////////////////////////////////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" x="44" y="52" width="76" height="76" clip-path="url(#logoClip)" style="image-rendering: pixelated;"/>
+    <rect x="44.5" y="52.5" width="75" height="75" rx="17.5" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+
+    <!-- Brand Title & Subtitle -->
+    <text x="142" y="86" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="30" font-weight="800" letter-spacing="-0.6">HyperLabX</text>
+
+    <!-- Official pill badge -->
+    <rect x="304" y="64" width="76" height="22" rx="11" fill="url(#accentPill)" stroke="#FFB020" stroke-opacity="0.38" stroke-width="0.9"/>
+    <text x="342" y="78.5" text-anchor="middle" fill="#FCD34D" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.6">OFFICIAL</text>
+
+    <text x="142" y="112" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="14" font-weight="500">Mobile Game Portal by Hyper Team · Clean Releases &amp; Guides</text>
+
+    <!-- Hairline divider -->
+    <line x1="44" y1="154" x2="796" y2="154" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
+
+    <!-- Bottom glass info pills -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="12" font-weight="600">
+      <rect x="44" y="170" width="124" height="27" rx="8" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="0.8"/>
+      <circle cx="58" cy="183.5" r="3" fill="#FFB020"/>
+      <text x="68" y="187.5" fill="#F4F4F5">hyperlabx.com</text>
+
+      <rect x="178" y="170" width="128" height="27" rx="8" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="0.8"/>
+      <circle cx="192" cy="183.5" r="3" fill="#34D399"/>
+      <text x="202" y="187.5" fill="#D4D4D8">No Root Needed</text>
+
+      <rect x="316" y="170" width="134" height="27" rx="8" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="0.8"/>
+      <circle cx="330" cy="183.5" r="3" fill="#38BDF8"/>
+      <text x="340" y="187.5" fill="#D4D4D8">Regular Updates</text>
+
+      <text x="796" y="187.5" text-anchor="end" fill="#A1A1AA" font-size="12" font-weight="500">contact@hyperlabx.com</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="839" height="219" rx="18" stroke="url(#borderGrad)" stroke-width="1"/>
+</svg>
