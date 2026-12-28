@@ -1,16 +1,21 @@
-## Hi there 👋
+<div align="center">
+  <a href="https://hyperlabx.com">
+    <img src="./hyperlabx_github_banner.svg" alt="HyperLabX — Mobile Game Portal" width="100%" />
+  </a>
 
-<!--
-**hyperlabx-official/hyperlabx-official** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <br />
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <p>
+    <a href="https://hyperlabx.com"><strong>hyperlabx.com</strong></a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://hyperlabx.com/mods">Releases</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://hyperlabx.com/requests">Requests</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://hyperlabx.com/guides">Guides</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://hyperlabx.com/vip">VIP</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="mailto:contact@hyperlabx.com">Contact</a>
+  </p>
+</div>
